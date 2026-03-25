@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "767982715870",
+    "firebase_url": "https://ltdd-ce0a5-default-rtdb.firebaseio.com",
+    "project_id": "ltdd-ce0a5",
+    "storage_bucket": "ltdd-ce0a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767982715870:android:06890d5526a9d92cca534f",
+        "android_client_info": {
+          "package_name": "com.example.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_3pm6VDmMP7nKDYH3QdqWiRfFeo-o_Io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767982715870:android:637bedefb2e52792ca534f",
+        "android_client_info": {
+          "package_name": "com.example.lab_7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_3pm6VDmMP7nKDYH3QdqWiRfFeo-o_Io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
